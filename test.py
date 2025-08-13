@@ -1,5 +1,5 @@
 import requests
-OPENROUTER_API_KEY = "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"
+OPENROUTER_API_KEY = "key"
 
 def search_code(query, top_k=5):
     query_embedding = embedder.encode(query).tolist()
