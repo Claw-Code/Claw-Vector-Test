@@ -1,3 +1,8 @@
 vector
 game_vector_db
 endless-runner
+node_modules
+.env
+chromadb_export.json
+package-lock.json
+chromadb_export.json
